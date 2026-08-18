@@ -4,13 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SkillUp! — Learn Something New</title>
+    <title>SkillUp — Learn Something New</title>
 
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* ================= CLOCK IMAGE ================= */
+
+        .clock-image-wrap {
+            width: 100%;
+            margin-top: 18px;
+            display: flex;
+            justify-content: center;
+            overflow: visible;
+        }
+
+        .clock-image {
+            width: 100%;
+            max-width: 330px;
+            height: 185px;
+            object-fit: cover;
+            border-radius: 18px;
+            display: block;
+            cursor: pointer;
+            transition:
+                transform 0.45s ease,
+                box-shadow 0.45s ease,
+                filter 0.45s ease;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .clock-image:hover {
+            transform: scale(1.06) translateY(-5px);
+            box-shadow:
+                0 0 12px rgba(255, 255, 255, 0.35),
+                0 0 30px rgba(255, 255, 255, 0.18),
+                0 15px 40px rgba(0, 0, 0, 0.45);
+            filter: brightness(1.08);
+        }
+
+        @media (max-width: 768px) {
+            .clock-image {
+                max-width: 280px;
+                height: 160px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -117,6 +160,16 @@
                     Loading...
                 </div>
 
+            </div>
+
+
+            <!-- IMAGE UNDER CLOCK -->
+            <div class="clock-image-wrap">
+                <img
+                    src="images/image.eng.jpg"
+                    alt="SkillUp Learning"
+                    class="clock-image"
+                >
             </div>
 
 
